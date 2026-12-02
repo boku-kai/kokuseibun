@@ -1,0 +1,33 @@
+{
+ "id": "w193",
+ "repo": "kokuseibun",
+ "repository": "https://github.com/boku-kai/kokuseibun",
+ "title": "告誓文",
+ "writer": "王羲之",
+ "script": "楷書",
+ "era": "晋",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 173,
+  "books": [
+   {
+    "book": "宋拓晋唐小楷 告誓文 (1932 年の複製)",
+    "year": "1932",
+    "source": "https://dl.ndl.go.jp/pid/1192938",
+    "holder": "国立国会図書館",
+    "count": 173,
+    "scripts": {
+     "楷書": 173
+    }
+   }
+  ]
+ }
+}
